@@ -1,21 +1,20 @@
 # Hi, I'm Yang
 
-Data Science and Big Data Technology student at Shanghai University of Electric Power.
-
-I build reproducible data projects and practical software tools.
+I study Data Science and Big Data Technology at Shanghai University of Electric Power.
+I focus on **data engineering and analysis**, especially how to make results reproducible and catch errors in data pipelines.
 
 ## Featured Projects
 
-- **[tmdb-spark-analytics](https://github.com/xy8829666-source/tmdb-spark-analytics)** — Scala/Spark movie analytics with 19/19 successful RDD–DataFrame comparisons, 5 independent Python checks, automated CI, and an ECharts dashboard using synthetic data.
-- **[wordnest](https://github.com/xy8829666-source/wordnest)** — Offline-first Flutter vocabulary app with SQLite storage, spaced review, transactional imports, and rollback tests.
-- **[mouse-battery-tray](https://github.com/xy8829666-source/mouse-battery-tray)** — Windows tray utility for Logitech PRO X SUPERLIGHT 2 battery status via HID++, with offline abnormal-state tests.
+- **[tmdb-spark-analytics](https://github.com/xy8829666-source/tmdb-spark-analytics)** — Spark RDD and DataFrame results matched in **19/19 analyses** at [three input sizes](https://github.com/xy8829666-source/tmdb-spark-analytics/blob/main/docs/scale-experiment.md), from 112 to 11,200 synthetic movie records. [CI](https://github.com/xy8829666-source/tmdb-spark-analytics/actions/workflows/verify-synthetic.yml) runs five independent Python checks on the base sample.
+- **[wordnest](https://github.com/xy8829666-source/wordnest)** — An offline-first Flutter app for vocabulary practice and spaced review. The 16-entry sample includes [SQLite tests](https://github.com/xy8829666-source/wordnest/blob/main/test/store_test.dart) for saved progress and recovery after a failed import.
+- **[mouse-battery-tray](https://github.com/xy8829666-source/mouse-battery-tray)** — A Windows tray utility for the Logitech PRO X SUPERLIGHT 2. It reads battery levels over HID++ and [skips alerts when the reading is unknown](https://github.com/xy8829666-source/mouse-battery-tray/blob/main/tests/BatteryTests.cs).
 
-## Focus
+## Tools and methods
 
 - **Data engineering** · Spark, Scala, data validation
-- **Data analysis** · Statistical definitions, dashboards, reproducibility
+- **Data analysis** · Python cross-checks, metric definitions, ECharts dashboards
 - **Software development** · Flutter, Dart, C#, SQLite, testing
 
 ## Notes
 
-I use AI tools for code generation, testing, and debugging support, and I document my own contribution and validation boundaries in each repository.
+I use AI tools for code generation, testing, and debugging. Each repository documents my contributions, what was tested, and what remains unverified.
